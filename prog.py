@@ -429,3 +429,5 @@ with gr.Blocks(title="NexusCalc") as demo:
 if __name__ == "__main__":
     # Launch on local server
     demo.launch(server_name="127.0.0.1", server_port=7860, css=css, theme=gr.themes.Default(), share=False)
+#asdfjnadfn
+#sdkjnf]
